@@ -1,0 +1,29 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: u-center
+Upstream-Contact: u-blox AG <support@u-blox.com>
+Source: <https://www.u-blox.com/en/product/u-center>
+
+Files:     *
+Copyright: u-blox AG <support@u-blox.com>
+License:   Expat
+ ELECTRONIC END USER LICENSE AGREEMENT
+ for u-blox software products
+ 
+ NOTICE TO USER:
+ THIS IS A CONTRACT.  BY INSTALLING THIS SOFTWARE YOU ACCEPT ALL THE TERMS AND CONDITIONS OF THIS AGREEMENT.
+ 
+ This u-blox ag ("u-blox") End User License Agreement accompanies the u-blox products and related explanatory materials ("Software").  The term "Software" also shall include any upgrades, modified versions or updates of the Software licensed to you by u-blox.  Please read this Agreement carefully.  At the end, you will be asked to accept this agreement and continue to install or, if you do not wish to accept this Agreement, to decline this agreement, in which case you will not be able to use the Software.
+ 
+ Upon your acceptance of this Agreement, u-blox grants to you a nonexclusive and nontransferable license to use the Software, provided that you agree to the following:
+ 
+ 1.  Use of the Software.  You may install the Software on a hard disk or other storage device; install and use the Software on a file server for use on a network for the purposes of (i) permanent installation onto hard disks or other storage devices or (ii) use of the Software over such network; and make backup copies of the Software.
+ 
+ 2.  Copyright and Trademark Rights.  The Software is owned by u-blox and its suppliers, and its structure, organization and code are the valuable trade secrets of u-blox and its suppliers.  The Software also is protected by United States Copyright Law and International Treaty provisions. You may use trademarks only insofar as required to comply with Section 1 of this Agreement and to identify printed output produced by the Software, in accordance with accepted trademark practice, including identification of trademark owner's name.  Such use of any trademark does not give you any rights of ownership in that trademark.  Except as stated above, this Agreement does not grant you any intellectual property rights in the Software.
+ 
+ 3.  Restrictions.  You agree not to modify, adapt, translate, reverse engineer, decompile, disassemble or otherwise attempt to discover the source code of the Software.  The Software is licensed and distributed by u-blox for the use in combination with u-blox hardware products only.
+ 
+ 4.  No Warranty.  The Software is being delivered to you AS IS and u-blox makes no warranty as to its use or performance.  u-blox AND ITS SUPPLIERS DO NOT AND CANNOT WARRANT THE PERFORMANCE OR RESULTS YOU MAY OBTAIN BY USING THE SOFTWARE OR DOCUMENTATION.  u-blox AND ITS SUPPLIERS MAKE NO WARRANTIES, EXPRESS OR IMPLIED, AS TO NONINFRINGEMENT OF THIRD PARTY RIGHTS, MERCHANTABILITY, OR FITNESS FOR ANY PARTICULAR PURPOSE.  IN NO EVENT WILL u-blox OR ITS SUPPLIERS BE LIABLE TO YOU FOR ANY CONSEQUENTIAL, INCIDENTAL OR SPECIAL DAMAGES, INCLUDING ANY LOST PROFITS OR LOST SAVINGS, EVEN IF A u-blox REPRESENTATIVE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES, OR FOR ANY CLAIM BY ANY THIRD PARTY.
+ 
+ 5. Governing Law and General Provisions.  This Agreement will be governed by the laws of Switzerland, excluding the application of its conflicts of law rules.  This Agreement will not be governed by the United Nations Convention on Contracts for the International Sale of Goods, the application of which is expressly excluded.  If any part of this Agreement is found void and unenforceable, it will not affect the validity of the balance of the Agreement, which shall remain valid and enforceable according to its terms.  This Agreement may only be modified in writing signed by an authorized officer of u-blox.
+ 
+ YOUR ACCEPTANCE OF THE FOREGOING AGREEMENT WAS INDICATED DURING INSTALLATION.

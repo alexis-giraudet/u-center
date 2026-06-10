@@ -1,10 +1,25 @@
 name: Build Debian Package
 
 on:
+  workflow_call:
   workflow_dispatch:
 
 jobs:
   build:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      - name: Install dependencies
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install devscripts equivs
+          sudo mk-build-deps --install debian/control --tool "apt-get -qq" --remove
+      - name: Build package
+        run: |
+          tar --verbose --extract --file u-center-*.tar*
+          mv --verbose debian/ u-center-*/
+          (cd u-center-*/ && debuild)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: deb
+          path: ${{ github.workspace }}/*.deb

@@ -1,0 +1,22 @@
+Source: u-center
+Section: misc
+Priority: optional
+Maintainer: Alexis Giraudet <alexis.giraudet@nav-timing.safrangroup.com>
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.7.3
+Homepage: https://www.u-blox.com/en/product/u-center
+Rules-Requires-Root: no
+
+Package: u-center
+Architecture: all
+Depends:
+ ${misc:Depends},
+ wine32:i386
+Description: GNSS evaluation software for Windows
+ Software designed for u-blox M8, M9, F9, and legacy GNSS products, and for other compatible systems.
+ u-center evaluation software provides system integrators and end users with a quick and simple
+ way to interface with u-blox GNSS chipsets, modules and boards. It enables easy evaluation,
+ performance testing, development and debugging of GNSS positioning chips and modules. u-center
+ allows easy connection to u-blox products and provides a suite of features to view, log, and analyze
+ performance.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+    <mime-type type="application/x-u-center-ubx">
+        <comment>u-center UBX</comment>
+        <glob pattern="*.ubx"/>
+        <icon name="u-center"/>
+    </mime-type>
+    <mime-type type="application/x-u-center-uwx">
+        <comment>u-center UWX</comment>
+        <glob pattern="*.uwx"/>
+        <icon name="u-center"/>
+    </mime-type>
+</mime-info>

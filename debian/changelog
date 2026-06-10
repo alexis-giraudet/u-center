@@ -1,0 +1,6 @@
+u-center (25.06-1) UNRELEASED; urgency=low
+
+  [ Bug ﬁx ]
+  * Fixed a bug in the Universal GNSS Driver view where the ﬁx status was reported incorrectly.
+
+ -- Alexis Giraudet <alexis.giraudet@nav-timing.safrangroup.com>  Wed, 10 Jun 2026 12:36:49 +0200
